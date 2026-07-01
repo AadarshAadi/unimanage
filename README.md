@@ -75,12 +75,6 @@ You need to create the database before importing the SQL file into it.
    - Compile and run the `Splash` class to start the application.
    - Initial Username: `kvr10` Password: `admin.`
 
-## Alternative
-   - Ensure that you have created the Database `UniversityManagement`, and imported the [`UniversityManagement.sql`](https://github.com/Kvr-10/University-Management-System/tree/master/database) file from the repository into your MySQL database.  
-   - You can directly download the JAR file from the [Releases page](https://github.com/Kvr-10/University-Management-System/releases/latest) and run it.    
-   - Download [University-Management-System](https://github.com/Kvr-10/University-Management-System/releases/latest/download/UniversityMS.jar) Application.   
-   - Initial Username: `kvr10` Password: `admin.`
-
 ## Usage
 
 - **Splash:** Starts the application with a animation.
