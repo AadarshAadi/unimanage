@@ -53,28 +53,6 @@ The University Management System is a comprehensive Java-based application desig
      - `JCalendar.jar` Download [JCalender](https://toedter.com/jcalendar/)
      - `RS2XML.jar` Download [RS2XML](https://sourceforge.net/projects/finalangelsanddemons/files/rs2xml.jar/download)
 
-## Database Setup
-
-You need to create the database before importing the SQL file into it.
-  
-  ```sql
-  CREATE DATABASE UniversityManagement;
-  ```
-
- **Import the SQL File:**   
- 
-   Download the [`UniversityManagement.sql`](https://github.com/Kvr-10/University-Management-System/tree/master/database) file from the repository and import it into your MySQL database.  
-   You can use tools like MySQL Workbench, phpMyAdmin, or command-line tools to execute the SQL script.
-
-   ```shell
-   mysql -u username -p UniversityManagement < path/to/UniversityManagement.sql
-   ```
-  **Note:** Make sure to update the username and password in the `DriverManager.getConnection` method within your `Connectionmysql` class to match your MySQL database credentials.
-
-**Run the Application:**
-   - Compile and run the `Splash` class to start the application.
-   - Initial Username: `kvr10` Password: `admin.`
-
 ## Usage
 
 - **Splash:** Starts the application with a animation.
